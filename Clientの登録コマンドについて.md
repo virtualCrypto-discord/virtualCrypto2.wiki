@@ -1,7 +1,7 @@
 [OpenID Connect Dynamic Client Registration 1.0 incorporating errata set 1](https://openid.net/specs/openid-connect-registration-1_0.html)をベースに仕立て上げました。
 読まなくても利用できますが読むと助けになることがあるかもしれません。
 
-`/application register`を用いて、Clientを登録します。
+`/application register`を用いて、Clientを登録します。  
 TODO: コマンド名これで大丈夫ですか?
 
 パラメータを示します。
