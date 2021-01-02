@@ -17,9 +17,10 @@ TODO: 適当なURL
   * redirect_uriを使用しないため不要ですが`["code"]`が前述の仕様ではデフォルトとされているためです。
 * grant_types
   * トークンエンドポイントへどのようなリクエストを投げるかの設定です。
-  * `["unbound_authorization_code"]`である必要があります。
+  * `"unbound_authorization_code"`を含む必要があります。
     * 前述の仕様ではauthorization_codeがデフォルトとされていますがauthorization_codeとはclient_idに結び付けられていないcodeが発行される点で異なるためべつのgrant_typeを用意しました。
     * unbound_authorization_codeはvirtualCryptoの拡張です。
+  * また、refresh tokenを使用する場合は`"refresh_token"`も含めなければなりません。
 * application_type
   * アプリケーションの種類の設定です。
   * `"native"`を指定する必要があります。
