@@ -1,8 +1,8 @@
 [OpenID Connect Dynamic Client Registration 1.0 incorporating errata set 1](https://openid.net/specs/openid-connect-registration-1_0.html)をベースに仕立て上げました。
 読まなくても利用できますが読むと助けになることがあるかもしれません。
 
-Personal Access Tokenを使用して
-TODO: 適当なURL
+Personal Access Tokenを使用して  
+TODO: 適当なURL  
 へ登録リクエストをJSON形式で送信してください。
 
 使用可能なパラメータを示します。
